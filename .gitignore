@@ -1,0 +1,13 @@
+node_modules/
+.test/
+*.log
+settings.json
+settings.json.tmp
+*.zip
+.env*
+dist/
+__pycache__/
+*.pyc
+*.lnk
+*.exe
+*.bak
